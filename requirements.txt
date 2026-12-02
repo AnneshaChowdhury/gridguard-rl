@@ -1,0 +1,11 @@
+pandapower>=2.14
+networkx
+numpy
+pytest
+# training (GPU machine only)
+torch
+transformers
+trl
+peft
+datasets
+accelerate
